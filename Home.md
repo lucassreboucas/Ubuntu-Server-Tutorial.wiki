@@ -17,4 +17,6 @@ Clique e faça [download](https://ubuntu.com/download/server)
 
 > 5 GB de espaço livre no disco rígido
 
+[Próxima página](https://github.com/lucassreboucas/Ubuntu-Server-Tutorial/wiki/1.-M%C3%A1quina-Virtual-e-Instala%C3%A7%C3%A3o)
+
 > Uma porta USB ou uma unidade de DVD para a mídia do instalador
