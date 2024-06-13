@@ -20,4 +20,4 @@ Clique e faça [download](https://ubuntu.com/download/server)
 > Uma porta USB ou uma unidade de DVD para a mídia do instalador
 
 
-[Próxima página](https://github.com/lucassreboucas/Ubuntu-Server-Tutorial/wiki/1.-M%C3%A1quina-Virtual-e-Instala%C3%A7%C3%A3o)
+[Máquina virtual e instalação](https://github.com/lucassreboucas/Ubuntu-Server-Tutorial/wiki/1.-M%C3%A1quina-Virtual-e-Instala%C3%A7%C3%A3o)
